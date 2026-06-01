@@ -128,9 +128,6 @@ FinSight AI was built to bridge the gap between traditional fraud detection syst
 
 Saba Yasmeen Shaik
 
-Computer Science Engineering
-VIT Chennai
-
 GitHub: https://github.com/saba77y
 LinkedIn: www.linkedin.com/in/saba-yasmeen-shaik
 
